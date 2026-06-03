@@ -1,0 +1,7 @@
+# Example: include in your popescu.xyz server block
+# Deploy: copy dist/* to your web root's tax/ folder (e.g. /var/www/popescu.xyz/tax/)
+
+location /tax/ {
+  alias /var/www/popescu.xyz/tax/;
+  try_files $uri $uri/ /tax/index.html;
+}
